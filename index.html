@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Age Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🎂 Age Calculator</h1>
+
+      <div class="input-group">
+        <label for="birthdate">Enter Your Birthdate (DD/MM/YYYY)</label>
+        <input type="text" id="birthdate" placeholder="15/03/1990" />
+      </div>
+      <div class="input-group">
+        <label for="todayDate">Current Date (DD/MM/YYYY)</label>
+        <input type="text" id="todayDate" placeholder="29/11/2025" />
+      </div>
+      <button onclick="calculateAge()">Calculate Age</button>
+
+      <div class="error" id="error"></div>
+
+      <div class="result" id="result">
+        <h2 id="ageDisplay"></h2>
+        <p id="detailsDisplay"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
